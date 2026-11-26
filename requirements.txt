@@ -1,0 +1,1 @@
+# The current frontend demo uses only Python's built-in static file server.

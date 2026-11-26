@@ -1,0 +1,7 @@
+CampusPulse verification record
+
+Executed:
+- `node --check frontend/app.js` — passed (JavaScript syntax accepted by Node).
+
+Not executed:
+- Browser interaction checks and requested T1–T14/API tests. The attempted local preview could not bind a local web server in this environment, and the browser policy blocks opening local file URLs. No scenario is marked passed without execution.
